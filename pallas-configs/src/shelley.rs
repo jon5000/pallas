@@ -194,7 +194,7 @@ pub struct GenesisFile {
     pub network_magic: Option<u32>,
     pub protocol_params: ProtocolParams,
     pub security_param: Option<u32>,
-    pub slot_length: Option<u32>,
+    pub slot_length: Option<f32>,
     pub staking: Option<Staking>,
     pub system_start: Option<String>,
     pub update_quorum: Option<u32>,
